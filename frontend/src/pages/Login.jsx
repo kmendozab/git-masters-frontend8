@@ -19,7 +19,7 @@ const Login = () => {
       <div className="login-modern-container">
         <div className="visual-panel">
           <h2>Programa, gana puntos y escala en el ranking del desarrollo de calidad.</h2>
-          <p>Cada commit cuenta, cada práctica te acerca a la cima.</p>
+          <p>Cada commit cuenta, cada práctica te acerca más a la cima.</p>
         </div>
         <div className="login-panel">
           <div className="logo-text">GIT-MASTERS</div>
