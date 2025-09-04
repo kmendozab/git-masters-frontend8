@@ -1,0 +1,93 @@
+.ranking-container {
+  padding: 2rem;
+  text-align: center;
+  background: linear-gradient(135deg, #f8f9fa, #eef1f6);
+
+  h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+    color: #333;
+  }
+
+  p {
+    font-size: 1.1rem;
+    color: #555;
+  }
+
+  .ranking-list {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    .ranking-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #fff;
+      padding: 1rem 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s ease;
+
+      &:hover {
+        transform: translateY(-3px);
+      }
+
+      &.highlight {
+        background: #ffeaa7;
+        font-weight: bold;
+        border: 2px solid #f1c40f;
+      }
+
+      .rank-position {
+        font-size: 1.4rem;
+        font-weight: bold;
+        color: #444;
+      }
+
+      .rank-badge {
+        font-size: 1.8rem;
+      }
+
+      .rank-name {
+        flex: 1;
+        text-align: left;
+        margin-left: 1rem;
+        font-weight: 500;
+      }
+
+      .rank-points {
+        color: #007bff;
+        font-weight: bold;
+      }
+    }
+  }
+
+  .progress-section {
+    margin-top: 2.5rem;
+    text-align: center;
+
+    h2 {
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+      color: #222;
+    }
+
+    .progress-bar {
+      width: 80%;
+      height: 20px;
+      background: #ddd;
+      border-radius: 10px;
+      margin: 0 auto 0.5rem;
+      overflow: hidden;
+
+      .progress-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #00c6ff, #0072ff);
+        border-radius: 10px;
+        transition: width 0.5s ease;
+      }
+    }
+  }
+}

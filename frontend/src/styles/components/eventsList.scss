@@ -1,0 +1,67 @@
+// src/styles/components/eventsList.scss
+$bg-item: rgba(255,255,255,0.02);
+$accent: #00b4d8;
+$text: #e6edf3;
+$muted: #9aa6b2;
+
+.events-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.85rem;
+
+  .event-item {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: .9rem 1rem;
+    border-radius: 12px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.01), $bg-item);
+    border: 1px solid rgba(255,255,255,0.03);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    color: $text;
+    transform: translateY(8px);
+    opacity: 0;
+    animation: fadeInUp 0.6s cubic-bezier(.2,.9,.3,1) forwards;
+  }
+
+  /* stagger: cada hijo aparece con un pequeño delay */
+  .event-item:nth-child(1) { animation-delay: .06s; }
+  .event-item:nth-child(2) { animation-delay: .12s; }
+  .event-item:nth-child(3) { animation-delay: .18s; }
+  .event-item:nth-child(4) { animation-delay: .24s; }
+  .event-item:nth-child(5) { animation-delay: .30s; }
+
+  .left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .18rem;
+
+    .event-type {
+      font-weight: 700;
+      color: $accent;
+      font-size: .95rem;
+    }
+
+    .event-repo {
+      color: $muted;
+      font-size: .88rem;
+    }
+  }
+
+  .event-date {
+    color: $muted;
+    font-size: .82rem;
+    min-width: 96px;
+    text-align: right;
+  }
+}
+
+/* reuso de keyframes */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

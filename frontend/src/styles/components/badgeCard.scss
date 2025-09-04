@@ -1,0 +1,51 @@
+// src/styles/components/badgeCard.scss
+$card-bg: rgba(255,255,255,0.03);
+$card-border: rgba(255,255,255,0.04);
+$accent: #00b4d8;
+$accent-2: #6c63ff;
+$text: #e6edf3;
+
+.badge-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: .9rem 1rem;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid $card-border;
+  box-shadow: 0 8px 20px rgba(2,6,12,0.45);
+  color: $text;
+  transition: transform .28s cubic-bezier(.2,.9,.3,1), box-shadow .28s ease;
+  will-change: transform, box-shadow;
+  min-width: 220px;
+
+  &:hover {
+    transform: translateY(-8px) scale(1.01);
+    box-shadow: 0 20px 40px rgba(3,8,14,0.56), 0 0 28px rgba($accent, 0.09);
+  }
+
+  .badge-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 3px solid transparent;
+    border-image: linear-gradient(45deg, $accent, $accent-2) 1;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.45);
+    transition: transform .4s ease;
+  }
+
+  .badge-info {
+    h4 {
+      margin: 0;
+      font-size: 1rem;
+      color: $accent;
+      font-weight: 700;
+    }
+    p {
+      margin: .25rem 0 0;
+      color: #bfcbd6;
+      font-size: .88rem;
+    }
+  }
+}
